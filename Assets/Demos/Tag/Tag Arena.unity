@@ -2026,8 +2026,16 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 778002684}
     - target: {fileID: -4633212803809884236, guid: 97e9014ff8b7da94084a4ef2083bd63f, type: 3}
+      propertyPath: maxForce
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: -4633212803809884236, guid: 97e9014ff8b7da94084a4ef2083bd63f, type: 3}
       propertyPath: m_Enabled
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -4633212803809884236, guid: 97e9014ff8b7da94084a4ef2083bd63f, type: 3}
+      propertyPath: maxVelocity
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: -4633212803809884236, guid: 97e9014ff8b7da94084a4ef2083bd63f, type: 3}
       propertyPath: steeringBehaviors.Array.size
